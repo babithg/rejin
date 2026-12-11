@@ -157,6 +157,8 @@ h1, h2, h3, p { margin: 0; }
 .print:hover { transform: rotate(0) scale(1.04); z-index: 4; }
 .print img { width: 100%; object-fit: cover; }
 .print .hand { margin-top: 8px; font-size: 24px; color: var(--ink); }
+.caption-circled { position: relative; display: inline-block; }
+.caption-ring { position: absolute; left: -14px; top: -12px; width: calc(100% + 30px); height: calc(100% + 22px); overflow: visible; pointer-events: none; }
 .tape { position: absolute; top: -14px; left: 50%; width: 90px; height: 28px; margin-left: -45px; background: rgba(240, 230, 190, .78); transform: rotate(-4deg); }
 
 .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 40px 64px; }
@@ -236,7 +238,6 @@ h1, h2, h3, p { margin: 0; }
   .sheet.cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .prints { min-height: 0; display: flex; flex-direction: column; align-items: center; gap: 40px; padding-top: 16px; }
   .print { position: relative; left: auto !important; top: auto !important; width: min(84%, 320px) !important; }
-  .prints > svg { display: none; }
   .lb-stage .lb-btn[data-dir] { display: none; }
   .lb-print img { max-width: calc(100vw - 60px); }
 }
