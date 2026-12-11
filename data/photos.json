@@ -1,0 +1,506 @@
+[
+  {
+    "category": "product",
+    "file": "assets/img/product/product-01.jpg",
+    "thumb": "assets/img/product/product-01-sm.jpg",
+    "alt": "Ruby and diamond flower pendant on a gold chain",
+    "width": 788,
+    "height": 750
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-02.jpg",
+    "thumb": "assets/img/product/product-02-sm.jpg",
+    "alt": "Gold and diamond jhumka earrings",
+    "width": 1800,
+    "height": 1800
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-03.jpg",
+    "thumb": "assets/img/product/product-03-sm.jpg",
+    "alt": "Diamond knot bangle on black silk",
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-04.jpg",
+    "thumb": "assets/img/product/product-04-sm.jpg",
+    "alt": "Red heart-shaped gift tin with a bow",
+    "width": 1598,
+    "height": 1800
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-05.jpg",
+    "thumb": "assets/img/product/product-05-sm.jpg",
+    "alt": "Ruby flower stud earrings with diamond hearts",
+    "width": 1800,
+    "height": 1800
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-06.jpg",
+    "thumb": "assets/img/product/product-06-sm.jpg",
+    "alt": "Gold infinity ring on black",
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-07.jpg",
+    "thumb": "assets/img/product/product-07-sm.jpg",
+    "alt": "Rose gold diamond halo ring",
+    "width": 1150,
+    "height": 1150
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-08.jpg",
+    "thumb": "assets/img/product/product-08-sm.jpg",
+    "alt": "Red scented candle in a glass jar",
+    "width": 982,
+    "height": 1242
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-09.jpg",
+    "thumb": "assets/img/product/product-09-sm.jpg",
+    "alt": "Coconut oil pouch for Loud IMC on green",
+    "width": 972,
+    "height": 998
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-10.jpg",
+    "thumb": "assets/img/product/product-10-sm.jpg",
+    "alt": "Ruby and diamond cluster pendant",
+    "width": 790,
+    "height": 758
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-11.jpg",
+    "thumb": "assets/img/product/product-11-sm.jpg",
+    "alt": "Diamond bracelet on a wrist",
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-12.jpg",
+    "thumb": "assets/img/product/product-12-sm.jpg",
+    "alt": "Silver diamond knot bangle on white",
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-13.jpg",
+    "thumb": "assets/img/product/product-13-sm.jpg",
+    "alt": "Stack of bangles on black leather",
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-14.jpg",
+    "thumb": "assets/img/product/product-14-sm.jpg",
+    "alt": "Gold spike bangle with crystal head",
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-15.jpg",
+    "thumb": "assets/img/product/product-15-sm.jpg",
+    "alt": "Heart gift tin with chocolates on red",
+    "width": 1200,
+    "height": 1800
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-16.jpg",
+    "thumb": "assets/img/product/product-16-sm.jpg",
+    "alt": "Gold ring with coloured gemstone petals",
+    "width": 1800,
+    "height": 1800
+  },
+  {
+    "category": "product",
+    "file": "assets/img/product/product-17.jpg",
+    "thumb": "assets/img/product/product-17-sm.jpg",
+    "alt": "Silver love-knot cuff",
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-01.jpg",
+    "thumb": "assets/img/automobile/automobile-01-sm.jpg",
+    "alt": "Off-road SUV in a muddy field with a spotter",
+    "width": 1450,
+    "height": 1448
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-02.jpg",
+    "thumb": "assets/img/automobile/automobile-02-sm.jpg",
+    "alt": "Motocross rider adjusting his bike",
+    "width": 956,
+    "height": 1442
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-03.jpg",
+    "thumb": "assets/img/automobile/automobile-03-sm.jpg",
+    "alt": "Inside a car looking through the windscreen",
+    "width": 1800,
+    "height": 1058
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-04.jpg",
+    "thumb": "assets/img/automobile/automobile-04-sm.jpg",
+    "alt": "Volkswagen Motorsport rally car detail",
+    "width": 1800,
+    "height": 1157
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-05.jpg",
+    "thumb": "assets/img/automobile/automobile-05-sm.jpg",
+    "alt": "Dirt bike tyre and exhaust close-up",
+    "width": 1800,
+    "height": 1198
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-06.jpg",
+    "thumb": "assets/img/automobile/automobile-06-sm.jpg",
+    "alt": "Jeep in red mud, photographed on a phone",
+    "width": 1800,
+    "height": 1199
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-07.jpg",
+    "thumb": "assets/img/automobile/automobile-07-sm.jpg",
+    "alt": "Dirt bike rider on a red-earth track",
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-08.jpg",
+    "thumb": "assets/img/automobile/automobile-08-sm.jpg",
+    "alt": "Motocross rider posing with his bike",
+    "width": 1200,
+    "height": 1800
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-09.jpg",
+    "thumb": "assets/img/automobile/automobile-09-sm.jpg",
+    "alt": "White Jeep on a green hilltop",
+    "width": 1800,
+    "height": 1201
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-10.jpg",
+    "thumb": "assets/img/automobile/automobile-10-sm.jpg",
+    "alt": "Jeep with headlights on in dense forest",
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-11.jpg",
+    "thumb": "assets/img/automobile/automobile-11-sm.jpg",
+    "alt": "Motorcyclist leaning into a fast corner",
+    "width": 1200,
+    "height": 1800
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-12.jpg",
+    "thumb": "assets/img/automobile/automobile-12-sm.jpg",
+    "alt": "Adventure motorcycle riding through dry grass",
+    "width": 1800,
+    "height": 1196
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-13.jpg",
+    "thumb": "assets/img/automobile/automobile-13-sm.jpg",
+    "alt": "White SUV crossing a red-earth course",
+    "width": 1800,
+    "height": 1202
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-14.jpg",
+    "thumb": "assets/img/automobile/automobile-14-sm.jpg",
+    "alt": "Jeep among palm fronds on red earth",
+    "width": 1800,
+    "height": 1249
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-15.jpg",
+    "thumb": "assets/img/automobile/automobile-15-sm.jpg",
+    "alt": "SUV at night with the crew in front",
+    "width": 1800,
+    "height": 1198
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-16.jpg",
+    "thumb": "assets/img/automobile/automobile-16-sm.jpg",
+    "alt": "Triumph Tiger 800 beside a paddy field",
+    "width": 1800,
+    "height": 1211
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-17.jpg",
+    "thumb": "assets/img/automobile/automobile-17-sm.jpg",
+    "alt": "Dirt bike rider on a rural trail",
+    "width": 1200,
+    "height": 1800
+  },
+  {
+    "category": "automobile",
+    "file": "assets/img/automobile/automobile-18.jpg",
+    "thumb": "assets/img/automobile/automobile-18-sm.jpg",
+    "alt": "Maruti Suzuki Jimny on a muddy forest trail",
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-01.jpg",
+    "thumb": "assets/img/interior/interior-01-sm.jpg",
+    "alt": "Bedroom with green cotton duvet for Thoppia",
+    "width": 1198,
+    "height": 1194
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-02.jpg",
+    "thumb": "assets/img/interior/interior-02-sm.jpg",
+    "alt": "Patterned quilt and orange curtain",
+    "width": 964,
+    "height": 1440
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-03.jpg",
+    "thumb": "assets/img/interior/interior-03-sm.jpg",
+    "alt": "Living room sofa with striped cushions",
+    "width": 942,
+    "height": 1422
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-04.jpg",
+    "thumb": "assets/img/interior/interior-04-sm.jpg",
+    "alt": "Handwoven cushions on a lawn",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-05.jpg",
+    "thumb": "assets/img/interior/interior-05-sm.jpg",
+    "alt": "Grey printed bedding by a ladder shelf",
+    "width": 1200,
+    "height": 1800
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-06.jpg",
+    "thumb": "assets/img/interior/interior-06-sm.jpg",
+    "alt": "Living room with a low wooden table",
+    "width": 952,
+    "height": 1442
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-07.jpg",
+    "thumb": "assets/img/interior/interior-07-sm.jpg",
+    "alt": "Grey bedding under sheer curtains",
+    "width": 1200,
+    "height": 1800
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-08.jpg",
+    "thumb": "assets/img/interior/interior-08-sm.jpg",
+    "alt": "Bedside lamp and wooden chest",
+    "width": 964,
+    "height": 1197
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-09.jpg",
+    "thumb": "assets/img/interior/interior-09-sm.jpg",
+    "alt": "Green zigzag cushions on a bed",
+    "width": 1453,
+    "height": 1800
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-10.jpg",
+    "thumb": "assets/img/interior/interior-10-sm.jpg",
+    "alt": "Mustard throw in a woven basket",
+    "width": 960,
+    "height": 1016
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-11.jpg",
+    "thumb": "assets/img/interior/interior-11-sm.jpg",
+    "alt": "Outdoor dining table with napkins",
+    "width": 1200,
+    "height": 1196
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-12.jpg",
+    "thumb": "assets/img/interior/interior-12-sm.jpg",
+    "alt": "Double-height dining room, featured by Architectural Digest India",
+    "width": 860,
+    "height": 1074
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-13.jpg",
+    "thumb": "assets/img/interior/interior-13-sm.jpg",
+    "alt": "Peach striped bedding",
+    "width": 1350,
+    "height": 1396
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-14.jpg",
+    "thumb": "assets/img/interior/interior-14-sm.jpg",
+    "alt": "Living space with a cane coffee table",
+    "width": 1080,
+    "height": 1189
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-15.jpg",
+    "thumb": "assets/img/interior/interior-15-sm.jpg",
+    "alt": "Bed with sheer printed curtains",
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "category": "interior",
+    "file": "assets/img/interior/interior-16.jpg",
+    "thumb": "assets/img/interior/interior-16-sm.jpg",
+    "alt": "Grey sofa with green cushions",
+    "width": 1080,
+    "height": 1163
+  },
+  {
+    "category": "people",
+    "file": "assets/img/people/people-01.jpg",
+    "thumb": "assets/img/people/people-01-sm.jpg",
+    "alt": "Actor Lal, cinematic portrait",
+    "width": 1406,
+    "height": 936
+  },
+  {
+    "category": "people",
+    "file": "assets/img/people/people-02.jpg",
+    "thumb": "assets/img/people/people-02-sm.jpg",
+    "alt": "Actor Kishore, low-key portrait",
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "category": "people",
+    "file": "assets/img/people/people-03.jpg",
+    "thumb": "assets/img/people/people-03-sm.jpg",
+    "alt": "Actor Sreenath Bhasi",
+    "width": 1800,
+    "height": 1193
+  },
+  {
+    "category": "people",
+    "file": "assets/img/people/people-04.jpg",
+    "thumb": "assets/img/people/people-04-sm.jpg",
+    "alt": "Elderly woman in a Kerala forest",
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "category": "people",
+    "file": "assets/img/people/people-05.jpg",
+    "thumb": "assets/img/people/people-05-sm.jpg",
+    "alt": "Campaign portrait with jewellery",
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "category": "people",
+    "file": "assets/img/people/people-06.jpg",
+    "thumb": "assets/img/people/people-06-sm.jpg",
+    "alt": "Man in the rain, campaign still",
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "category": "people",
+    "file": "assets/img/people/people-07.jpg",
+    "thumb": "assets/img/people/people-07-sm.jpg",
+    "alt": "Baby bath for Janika Ayurveda",
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "category": "people",
+    "file": "assets/img/people/people-08.jpg",
+    "thumb": "assets/img/people/people-08-sm.jpg",
+    "alt": "Heritage 1866 homestay campaign",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "category": "people",
+    "file": "assets/img/people/people-09.jpg",
+    "thumb": "assets/img/people/people-09-sm.jpg",
+    "alt": "Heritage 1866, warmth of a 158-year-old home",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "category": "people",
+    "file": "assets/img/people/people-10.jpg",
+    "thumb": "assets/img/people/people-10-sm.jpg",
+    "alt": "Tiara resort campaign, Calicut",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "category": "people",
+    "file": "assets/img/people/people-11.jpg",
+    "thumb": "assets/img/people/people-11-sm.jpg",
+    "alt": "Red umbrella on green hills, God's own country",
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "category": "people",
+    "file": "assets/img/people/people-12.jpg",
+    "thumb": "assets/img/people/people-12-sm.jpg",
+    "alt": "Camping at night by a lake",
+    "width": 1200,
+    "height": 1800
+  }
+]
