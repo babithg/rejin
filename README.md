@@ -51,6 +51,11 @@ Then open http://localhost:8000.
 
 The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`.
 
+- This repository uses SHA-256 object IDs, which `actions/checkout` does not support, so the workflow clones with plain `git`.
+- Only the website files are published (not `data/`, `tools/` or this README).
+- Actions are pinned to full commit SHAs; Dependabot (`.github/dependabot.yml`) opens a pull request when a new release is out.
+- The `github-pages` environment must allow deploys from `main` (Settings, Environments, github-pages).
+
 1. Merge this branch into `main`.
 2. In the repository on GitHub: **Settings, Pages, Build and deployment, Source: GitHub Actions**.
 3. Once the first run is green, the site is live at `https://<user>.github.io/rejin/`.

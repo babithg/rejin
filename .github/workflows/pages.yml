@@ -5,10 +5,8 @@ on:
     branches: [main]
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+# Least privilege: nothing by default, the deploy job asks for what it needs.
+permissions: {}
 
 concurrency:
   group: pages
@@ -16,15 +14,42 @@ concurrency:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      # This repository uses SHA-256 object IDs, which actions/checkout does not
+      # support, so clone with plain git (it detects the object format itself).
+      - name: Check out the pushed commit
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          git -c http.extraheader="$auth" clone --depth 1 --branch "$GITHUB_REF_NAME" \
+            "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" src
+          test "$(git -C src rev-parse HEAD)" = "$GITHUB_SHA" \
+            || { echo "::error::$GITHUB_REF_NAME moved since this run started; the newer push deploys instead."; exit 1; }
+
+      # Publish only the website, not data/, tools/ or the README.
+      - name: Stage the site
+        run: |
+          mkdir _site
+          cd src
+          cp -r index.html 404.html robots.txt sitemap.xml assets work about \
+            product automobile interior videos about-1 portfolio-1 ../_site/
+
+      # Third-party actions are pinned to full commit SHAs (tags can be moved).
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
-          path: .
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
